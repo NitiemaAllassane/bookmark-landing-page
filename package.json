@@ -13,7 +13,7 @@
     "svelte": "^5.28.1",
     "svelte-intersection-observer": "^1.0.0",
     "svelte-motion": "^0.12.2",
-    "vite": "^6.3.6"
+    "vite": "^6.4.1"
   },
   "dependencies": {
     "@iconify/svelte": "^5.0.0",
